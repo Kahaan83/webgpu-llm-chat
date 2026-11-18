@@ -9,7 +9,7 @@
 
 ## ✨ Overview
 
-Most "AI chat" apps are thin wrappers around a cloud API: every message is a network round-trip, every token costs money, and every conversation passes through a third-party server.
+Most "AI chat" apps are thin wrappers around a cloud API: every message is a network round-trip, every token costs money, and every conversation passes through a third-party server.  
 
 **Private AI Chat** removes all three constraints. Using [Transformers.js v3](https://huggingface.co/docs/transformers.js) and the [WebGPU API](https://www.w3.org/TR/webgpu/), the model downloads once, caches in the browser, and runs every subsequent generation locally on the user's own GPU. The result is a ChatGPT-style interface that works **fully offline**, costs **nothing per message**, and never sends a single token to a server.
 
@@ -63,7 +63,7 @@ All settings apply instantly via "Apply & Close" and can be reset to sensible de
 
 ## 🛠️ Tech Stack
 
-| Layer | Technology |
+| Layer   | Technology |
 |---|---|
 | Build tool / Framework | [Vite](https://vitejs.dev/) + [React](https://react.dev/) + TypeScript |
 | Styling | [Tailwind CSS](https://tailwindcss.com/) |
@@ -90,7 +90,7 @@ All settings apply instantly via "Apply & Close" and can be reset to sensible de
 └─────────────────────────┘                              └──────────────────────────┘
 ```
 
-### Design decisions
+### Design decisions  
 
 **Web Worker isolation** — Model loading and token generation are computationally heavy. Running them off the main thread keeps the UI (scrolling, typing, config panel) responsive even mid-generation.
 
