@@ -5,6 +5,10 @@
 **🔗 Live Demo:** [webgpu-llm-chat.vercel.app](https://webgpu-llm-chat.vercel.app/)
 **📦 Repository:** [github.com/Kahaan83/webgpu-llm-chat](https://github.com/Kahaan83/webgpu-llm-chat)
 
+<p align="center">
+  <img src="public/demo.gif" alt="Private AI Chat running a model locally in the browser via WebGPU" width="640" />
+</p>
+
 ---
 
 ## ✨ Overview
